@@ -5,4 +5,4 @@ Coding conventions:
 2. All functions/method names are in camel case.
 
 Package name:
-As per the conventions, all package names should be written in reverse order of domain names and should begin with lowercase letters.
+As per the convention, all package names should be written in reverse order of domain names and should begin with lowercase letters.
