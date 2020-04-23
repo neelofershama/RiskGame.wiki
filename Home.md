@@ -27,14 +27,14 @@ All the method declarations starts at line number 5 and body starts at 9. care i
 public class AttackPhase implements Initializable 
 
 8.Comments for methods
-     * This method is used for Showing warning if country selected to attack from has only one 1 troop
-     */
-    public void showWarning()
+    _ * This method is used for Showing warning if country selected to attack from has only one 1 troop_
+     _*/_
+    _public void showWarning()_
 
 9.Declaration
 One declaration per line is recommended since it encourages commenting. 
-int a
-int b
+_int a_
+_int b_
 the above notation is preferred over int a,b
 
 10.Method declaration
@@ -42,15 +42,15 @@ public void defendingCountryClicked(ActionEvent actionEvent)
 There should be spaces between the public and void and in same way after method declaration the braces shouldn't be having spaces.
 
 11.Return Statements
-    public int getId() {
-        return player_id;
-    }
+  _  public int getId() {_
+        _return player_id;_
+    _}_
 while writing a return statement the important point is to declare it with the return type value.
 
 12.Exception handling
-try {
-            boolean res = takefile();
-catch (IOException e) {
-            e.printStackTrace();
+_try {_
+            _boolean res = takefile();_
+_catch (IOException e) {_
+            _e.printStackTrace();_
 
 
