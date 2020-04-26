@@ -68,13 +68,18 @@ _catch (IOException e) {_
 13.Blank Lines
 Blank lines indicate the readability of the code they should be given under following circumstances
   a. between sections and source code.
+
   b. between class and interface definition.
+
   c. between methods.
+
   d. between logical sections in the method.
 
 14.Blank Spaces
 Blank spaces should be only used under following conditions
+
   a. the expressions in for statement should be separated by spaces.
+
   b. the blank spaces can be given in print statements in order to improve the readability.
   
    
